@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inscribir materias</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  </head>
+  <body class="min-h-screen bg-gray-50">
+    <div class="container py-5">
+      <div class="card shadow mb-4">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h1 class="h3 text-primary"><i class="fas fa-book me-2"></i>Inscribir materias</h1>
+            <div>
+              <a href="home.html" class="btn btn-outline-primary me-2"><i class="fas fa-arrow-left me-1"></i> Volver</a>
+              <button id="btnLogout" class="btn btn-outline-danger"><i class="fas fa-sign-out-alt me-1"></i> Cerrar sesión</button>
+            </div>
+          </div>
+          <ul class="nav nav-tabs mb-3" id="enrollTabs">
+            <li class="nav-item">
+              <button id="tabView" class="nav-link active" type="button"><i class="fas fa-list me-2"></i>Mis inscripciones</button>
+            </li>
+            <li class="nav-item">
+              <button id="tabEnroll" class="nav-link" type="button"><i class="fas fa-plus me-2"></i>Inscribir materias</button>
+            </li>
+          </ul>
+          <div id="sectionView">
+            <h4 class="mb-3"><i class="fas fa-list me-2"></i>Inscripciones actuales</h4>
+            <div id="currentInscriptions" class="row g-3">
+              <!-- Inscripciones actuales -->
+            </div>
+          </div>
+          <div id="sectionEnroll" class="d-none">
+            <h4 class="mb-3"><i class="fas fa-users me-2"></i>Grupos disponibles</h4>
+            <div id="availableGroups" class="row g-3">
+              <!-- Grupos disponibles -->
+            </div>
+            <div class="mt-4 text-end">
+              <button id="btnInscribir" class="btn btn-success"><i class="fas fa-check me-2"></i>Inscribir seleccionados</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="taskStatus" class="mt-4"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="api_constants.js"></script>
+      <script src="storage_service.js"></script>
+      <script src="api_service.js"></script>
+      <script src="inscripciones_service.js"></script>
+      <script src="enroll.js"></script>
+  </body>
+</html>
